@@ -4,7 +4,7 @@ Formada em **Análise e Desenvolvimento de Sistemas (ADS)** no Litoral Norte de 
 
 [![Portfólio](https://img.shields.io/badge/PORTF%C3%93LIO-NIICKCODES.GITHUB.IO-9D4EDD?style=for-the-badge&logo=googlechrome&logoColor=white)](https://niickcodes.github.io/portfolio-nicoli-santos/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-NICOLI--SANTOS--DEV-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicoli-santos-dev/)
-[![Email](https://img.shields.io/badge/EMAIL-DNICOLISANTOS19%40GMAIL.COM-4A3A59?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dnicolisantos19@gmail.com)
+[![Email](https://img.shields.io/badge/EMAIL-CONTATO-4A3A59?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dnicolisantos19@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WHATSAPP-(12)%2099220--3393-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5512992203393)
 
 ---
