@@ -1,4 +1,4 @@
-# Olá, eu sou a Nicoli Dos Santos 🐱
+# Olá, eu sou a Nicoli Santos 🐱
 
 Formada em **Análise e Desenvolvimento de Sistemas (ADS)** no Litoral Norte de SP, com foco em **Dados, Inteligência Artificial, Segurança Web e Interfaces Acessíveis**.
 
